@@ -1,0 +1,1 @@
+Mon-Tonomous by Darion Kellar: 25 labs in one autonomous core, divided evenly 5 lanes x 5: quantum, SI/agents, cybersecurity, Monad/Web3, infra. SIx Core on top plus a full council: Gemini Argon 4 Extended Thinking DECIDER (tighten-only, sha256 trace) and Google Flow plan-only seats. Pure Python stdlib, offline, deterministic, zero network latency.
